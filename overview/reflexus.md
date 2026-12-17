@@ -33,4 +33,4 @@ Use the official URL for the specific app. A website launch link confirms where 
 
 The Reflexus site’s language picker offers English, Kiswahili, Yorùbá, Hausa, Igbo, Setswana, chiShona, French, Portuguese, Spanish, Bahasa Indonesia, Hindi, Afrikaans, Arabic and Simplified Chinese. Arabic uses a right-to-left layout. Use each app’s language settings to check its own content coverage. Daily Bread has a different list of 13 editions, and Academy content coverage varies by course or session.
 
-Use the shared [Privacy Policy](https://reflexus.net/privacy/) and [Terms of Service](https://reflexus.net/terms/). The current site keeps the legal document bodies in English. The [Support page](https://reflexus.net/support) has a topic for each app and uses [hi@reflexus.net](mailto:hi@reflexus.net) for follow-up.
+Use the shared [Privacy Policy](https://reflexus.net/privacy/) and [Terms of Service](https://reflexus.net/terms/). The current site keeps the legal document bodies in English. The [Support page](https://reflexus.net/support) has a topic for each app and an assistant, Susan, for follow-up; the site publishes no support email address.

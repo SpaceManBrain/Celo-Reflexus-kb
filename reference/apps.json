@@ -1,0 +1,73 @@
+{
+  "reflexus": {
+    "name": "Reflexus",
+    "aliases": [
+      "Reflexus website",
+      "Reflexus Mini Apps"
+    ],
+    "launch": "https://reflexus.net/",
+    "support": "https://reflexus.net/support"
+  },
+  "daily-bread": {
+    "name": "Daily Bread",
+    "aliases": [
+      "Daily Bread Bible",
+      "Celo Bible",
+      "Bible verse app"
+    ],
+    "launch": "https://bible.reflexus.net/",
+    "overview": "https://reflexus.net/apps/daily-bread",
+    "support": "https://reflexus.net/support?app=daily-bread"
+  },
+  "akiba": {
+    "name": "Akiba",
+    "aliases": [
+      "Money Moves",
+      "Celo Akiba"
+    ],
+    "launch": "https://akiba.reflexus.net/",
+    "overview": "https://reflexus.net/apps/money-moves",
+    "support": "https://reflexus.net/support?app=money-moves"
+  },
+  "flare": {
+    "name": "FLARE",
+    "aliases": [
+      "Celo Flare",
+      "FLARE emergency app"
+    ],
+    "launch": "https://flare.reflexus.net/",
+    "overview": "https://reflexus.net/apps/celo-flare",
+    "support": "https://reflexus.net/support?app=celo-flare"
+  },
+  "two-hands": {
+    "name": "Two Hands",
+    "aliases": [
+      "Relationship Rulebook",
+      "Celo Relationship"
+    ],
+    "launch": "https://relations.reflexus.net/",
+    "overview": "https://reflexus.net/apps/relationship-rulebook",
+    "support": "https://reflexus.net/support?app=relationship-rulebook"
+  },
+  "edu-kids": {
+    "name": "Edu Kids",
+    "aliases": [
+      "Kids Education",
+      "Celo Kids",
+      "Pip the Fox"
+    ],
+    "launch": "https://kids.reflexus.net/",
+    "overview": "https://reflexus.net/apps/kids-education",
+    "support": "https://reflexus.net/support?app=kids-education"
+  },
+  "celo-academy": {
+    "name": "Celo Academy",
+    "aliases": [
+      "Academy",
+      "Celo-Academy"
+    ],
+    "launch": "https://academy.reflexus.net/",
+    "overview": "https://reflexus.net/apps/celo-academy",
+    "support": "https://reflexus.net/support?app=celo-academy"
+  }
+}

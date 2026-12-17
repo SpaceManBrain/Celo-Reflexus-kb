@@ -1,0 +1,26 @@
+# Reflexus
+
+> English support documentation for the Reflexus website and Mini Apps. Use the app-specific guide when answering questions about a plan, language, setting or purchase.
+
+## Reflexus and support
+
+- [App directory](overview/reflexus.md)
+- [Getting started](guides/start-here.md)
+- [Reflexus Support](https://reflexus.net/support)
+
+## App guides
+
+- [Daily Bread](apps/daily-bread.md)
+- [Akiba](apps/akiba.md)
+- [FLARE](apps/flare.md)
+- [Two Hands](apps/two-hands.md)
+- [Edu Kids](apps/edu-kids.md)
+- [Celo Academy](apps/celo-academy.md)
+
+## Shared support
+
+- [MiniPay purchases and recovery](guides/minipay-payments.md)
+- [Troubleshooting](guides/troubleshooting.md)
+- [Privacy and device data](guides/privacy-and-data.md)
+- [Privacy Policy](https://reflexus.net/privacy/)
+- [Terms of Service](https://reflexus.net/terms/)

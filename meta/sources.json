@@ -1,0 +1,144 @@
+{
+  "reviewed": "2026-12-17",
+  "scope": "Application behavior was reviewed against these clean source revisions. Public URLs were checked separately. A source revision and a reachable URL do not establish which payment configuration is active.",
+  "entries": {
+    "reflexus-site": {
+      "title": "Reflexus website, app directory, help and policies",
+      "repository": "Celo-Reflexus-Web",
+      "revision": "f001931c111de304cb6142c92d782a2d9a69b99d",
+      "files": [
+        "src/components/reflexus-apps.ts",
+        "src/components/ReflexusSupport.tsx",
+        "src/components/ReflexusPolicies.tsx",
+        "src/site-languages.ts",
+        "update.md"
+      ],
+      "publicLinks": [
+        "https://reflexus.net/",
+        "https://reflexus.net/support",
+        "https://reflexus.net/privacy/",
+        "https://reflexus.net/terms/"
+      ]
+    },
+    "daily-bread-app": {
+      "title": "Daily Bread application",
+      "repository": "Celo-Bible",
+      "revision": "0b690a69dcb7eaac64a0ee2efbe06915383e7028",
+      "files": [
+        "README.md",
+        "apps/daily-bread/DailyBread.jsx",
+        "apps/daily-bread/schedule.js",
+        "apps/daily-bread/reading-state.js",
+        "apps/daily-bread/payment.js",
+        "apps/daily-bread/usePremium.js",
+        "apps/daily-bread/Settings.jsx",
+        "data/bible/manifest.json"
+      ],
+      "publicLinks": [
+        "https://bible.reflexus.net/",
+        "https://reflexus.net/apps/daily-bread",
+        "https://reflexus.net/support?app=daily-bread"
+      ]
+    },
+    "akiba-app": {
+      "title": "Akiba application",
+      "repository": "Celo-Akiba",
+      "revision": "705218d706b485e73a0ca6406ccb72deb8dc060e",
+      "files": [
+        "README.md",
+        "src/components/akiba-app.tsx",
+        "src/lib/akiba.ts",
+        "src/lib/pay.ts"
+      ],
+      "publicLinks": [
+        "https://akiba.reflexus.net/",
+        "https://reflexus.net/apps/money-moves",
+        "https://reflexus.net/support?app=money-moves"
+      ]
+    },
+    "flare-app": {
+      "title": "FLARE application",
+      "repository": "Celo-Flare",
+      "revision": "aac932d0a16c62e3d5b0827080109eac623596ec",
+      "files": [
+        "src/components/flare/flare-app.tsx",
+        "src/lib/flare/meta.ts",
+        "src/lib/flare/minipay.ts",
+        "src/lib/flare/store.ts",
+        "src/lib/flare/i18n.ts"
+      ],
+      "publicLinks": [
+        "https://flare.reflexus.net/",
+        "https://reflexus.net/apps/celo-flare",
+        "https://reflexus.net/support?app=celo-flare"
+      ]
+    },
+    "relationship-app": {
+      "title": "Two Hands application",
+      "repository": "CELO-RELATIONSHIP",
+      "revision": "ad5868ee8883cdf242dfe34a46b690d26d188d30",
+      "files": [
+        "README.md",
+        "app/src/screens.tsx",
+        "app/src/config.ts",
+        "app/src/lib/daily.ts",
+        "app/src/lib/access.ts",
+        "app/src/lib/legal.ts"
+      ],
+      "publicLinks": [
+        "https://relations.reflexus.net/",
+        "https://reflexus.net/apps/relationship-rulebook",
+        "https://reflexus.net/support?app=relationship-rulebook"
+      ]
+    },
+    "kids-app": {
+      "title": "Edu Kids application",
+      "repository": "Celo-Kids",
+      "revision": "8342ded27592dc740aa02976be983041b4aa4b5b",
+      "files": [
+        "README.md",
+        "src/App.jsx",
+        "src/games.js",
+        "src/progress.js",
+        "src/Premium.jsx",
+        "src/premium.js",
+        "src/i18n.js"
+      ],
+      "publicLinks": [
+        "https://kids.reflexus.net/",
+        "https://reflexus.net/apps/kids-education",
+        "https://reflexus.net/support?app=kids-education"
+      ]
+    },
+    "academy-app": {
+      "title": "Celo Academy application and certificate sessions",
+      "repository": "CELO-ACADEMY",
+      "revision": "c655cb2ce9a9659f67afc390a66e27328d4c8849",
+      "files": [
+        "README.md",
+        "src/pages.mjs",
+        "src/sessions/catalog.mjs",
+        "src/sessions/progression.mjs",
+        "src/sessions/api.mjs",
+        "src/sessions/payment.mjs"
+      ],
+      "publicLinks": [
+        "https://academy.reflexus.net/education/",
+        "https://academy.reflexus.net/education/sessions/",
+        "https://reflexus.net/support?app=celo-academy"
+      ]
+    },
+    "minipay-faq": {
+      "title": "Official MiniPay FAQ and wallet support",
+      "publicLinks": [
+        "https://minipay.to/faq"
+      ]
+    },
+    "minipay-security": {
+      "title": "Official MiniPay wallet security guidance",
+      "publicLinks": [
+        "https://minipay.to/blog/how-secure-is-minipay"
+      ]
+    }
+  }
+}
